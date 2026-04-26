@@ -2,14 +2,6 @@
 
 TradeX is a high-performance trading platform frontend built with modularity and efficiency in mind. This repository contains the UI components and build logic for the TradeX ecosystem.
 
-## 🚀 Tech Stack
-
-- **Templating:** [EJS](https://ejs.co/) for dynamic HTML generation.
-- **Build System:** [Jake](https://jakejs.com/) JavaScript build tool.
-- **Testing:** [Mocha](https://mochajs.org/) for unit and integration testing.
-- **Bundling:** Browserify & UglifyJS for asset optimization.
-- **Linting:** ESLint for code quality.
-
 ## 🛠️ Prerequisites
 
 Before you begin, ensure you have the following installed:
